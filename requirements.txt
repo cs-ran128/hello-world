@@ -1,0 +1,12 @@
+# 主要依赖（Python 3.12）
+torch==2.5.1
+torchvision==0.20.1
+numpy>=1.26,<2.1
+pandas>=1.5
+matplotlib>=3.6
+scikit-learn>=1.4
+scipy>=1.10
+tensorboard>=2.14
+transformers==4.46.3
+gymnasium>=0.29
+pillow>=9.0

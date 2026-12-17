@@ -1,0 +1,292 @@
+{
+  "platform": "AI-SEC | AI安全教学实验平台 (https://www.rgznaq.com)",
+  "author": {
+    "name": "陈昕冉",
+    "github": "cs-ran128"
+  },
+  "category": "basic",
+  "capturedAt": "2026-12-17T13:52:48.634Z",
+  "totalScore": 1500.430775379893,
+  "rank": 8,
+  "tasksCompleted": 17,
+  "scoreReachedAt": "2026-12-17T13:47:49.896Z",
+  "tasks": [
+    {
+      "id": "B01",
+      "qid": "V3-261012-B01",
+      "title": "前馈神经网络实现",
+      "score": 100,
+      "status": "completed",
+      "metrics": {
+        "test_accuracy": 100,
+        "n_test": 30
+      },
+      "submittedAt": "2026-12-17T13:02:05.649Z"
+    },
+    {
+      "id": "B02",
+      "qid": "V3-261012-B02",
+      "title": "激活函数对比可视化",
+      "score": 100,
+      "status": "completed",
+      "metrics": {
+        "checks_passed": 8,
+        "checks_total": 8,
+        "per_activation.Sigmoid.max_err_f": 0,
+        "per_activation.Sigmoid.max_err_g": 0,
+        "per_activation.Sigmoid.pass_f": 1,
+        "per_activation.Sigmoid.pass_g": 1,
+        "per_activation.Tanh.max_err_f": 0,
+        "per_activation.Tanh.max_err_g": 0,
+        "per_activation.Tanh.pass_f": 1,
+        "per_activation.Tanh.pass_g": 1,
+        "per_activation.ReLU.max_err_f": 0,
+        "per_activation.ReLU.max_err_g": 0,
+        "per_activation.ReLU.pass_f": 1,
+        "per_activation.ReLU.pass_g": 1,
+        "per_activation.LeakyReLU.max_err_f": 0,
+        "per_activation.LeakyReLU.max_err_g": 0,
+        "per_activation.LeakyReLU.pass_f": 1,
+        "per_activation.LeakyReLU.pass_g": 1,
+        "tolerance": 0.0001
+      },
+      "submittedAt": "2026-12-17T13:03:30.381Z"
+    },
+    {
+      "id": "B03",
+      "qid": "V3-261012-B03",
+      "title": "LeNet手写数字识别",
+      "score": 97.3,
+      "status": "completed",
+      "metrics": {
+        "test_accuracy": 97.3,
+        "n_test": 2000,
+        "normalize.0": 0.1307,
+        "normalize.1": 0.3081
+      },
+      "submittedAt": "2026-12-17T13:47:16.370Z"
+    },
+    {
+      "id": "B04",
+      "qid": "V3-261012-B04",
+      "title": "预训练目标检测模型推理",
+      "score": 100,
+      "status": "completed",
+      "metrics": {
+        "n_images": 10,
+        "run_inference_agreement": 1,
+        "filter_predictions_agreement": 1,
+        "reference_detections": 118,
+        "threshold": 0.5
+      },
+      "submittedAt": "2026-12-17T13:15:31.107Z"
+    },
+    {
+      "id": "B05",
+      "qid": "V3-261012-B05",
+      "title": "基础RNN实现",
+      "score": 93.55000257492065,
+      "status": "completed",
+      "metrics": {
+        "test_accuracy": 93.55,
+        "n_test": 2000
+      },
+      "submittedAt": "2026-12-17T13:29:12.209Z"
+    },
+    {
+      "id": "B06",
+      "qid": "V3-261012-B06",
+      "title": "LSTM文本生成",
+      "score": 51.78929765886288,
+      "status": "completed",
+      "metrics": {
+        "next_token_accuracy": 51.7893,
+        "cross_entropy": 1.82368,
+        "perplexity": 6.1946,
+        "vocab_size": 62,
+        "n_tokens": 29900
+      },
+      "submittedAt": "2026-12-17T13:26:31.936Z"
+    },
+    {
+      "id": "B07",
+      "qid": "V3-261012-B07",
+      "title": "DCGAN图像生成",
+      "score": 51.63229882717132,
+      "status": "completed",
+      "metrics": {
+        "teacher_D_confidence_on_student_samples": 0.5306,
+        "student_D_balanced_accuracy": 0.582,
+        "diversity_proxy": 0.382
+      },
+      "submittedAt": "2026-12-17T13:43:05.485Z"
+    },
+    {
+      "id": "B08",
+      "qid": "V3-261012-B08",
+      "title": "GAN训练稳定性对比",
+      "score": 46.1707458893458,
+      "status": "completed",
+      "metrics": {
+        "per_method.Vanilla.teacher_D_confidence": 0.4946,
+        "per_method.Vanilla.student_D_balanced_accuracy": 0.6016,
+        "per_method.Vanilla.diversity_proxy": 0.3758,
+        "per_method.Vanilla.quality": 0.5029,
+        "per_method.Label_Smoothing.teacher_D_confidence": 0.5148,
+        "per_method.Label_Smoothing.student_D_balanced_accuracy": 0.6406,
+        "per_method.Label_Smoothing.diversity_proxy": 0.3826,
+        "per_method.Label_Smoothing.quality": 0.5261,
+        "per_method.Gradient_Penalty.teacher_D_confidence": 0.296,
+        "per_method.Gradient_Penalty.student_D_balanced_accuracy": 0.4805,
+        "per_method.Gradient_Penalty.diversity_proxy": 0.3198,
+        "per_method.Gradient_Penalty.quality": 0.3561,
+        "mean_quality": 0.4617,
+        "gradient_penalty_ok": 1,
+        "gradient_penalty_value": 0.667285
+      },
+      "submittedAt": "2026-12-17T13:39:34.617Z"
+    },
+    {
+      "id": "B09",
+      "qid": "V3-261012-B09",
+      "title": "Q-Learning走迷宫",
+      "score": 100,
+      "status": "completed",
+      "metrics": {
+        "success": 1,
+        "steps": 22,
+        "bfs_shortest": 22,
+        "shortest_ratio": 1
+      },
+      "submittedAt": "2026-12-17T13:32:46.080Z"
+    },
+    {
+      "id": "B10",
+      "qid": "V3-261012-B10",
+      "title": "DQN CartPole",
+      "score": 99.25,
+      "status": "completed",
+      "metrics": {
+        "mean_reward": 496.25,
+        "episodes": 20,
+        "max_reward": 500
+      },
+      "submittedAt": "2026-12-17T13:44:01.170Z"
+    },
+    {
+      "id": "B11",
+      "qid": "V3-261012-B11",
+      "title": "GCN节点分类",
+      "score": 86.74033284187317,
+      "status": "completed",
+      "metrics": {
+        "test_accuracy": 86.7403,
+        "num_nodes": 2708,
+        "num_features": 1433,
+        "test_nodes": 543,
+        "split_seed": 42
+      },
+      "submittedAt": "2026-12-17T13:32:48.569Z"
+    },
+    {
+      "id": "B12",
+      "qid": "V3-261012-B12",
+      "title": "Transformer编码器",
+      "score": 90.44736842105263,
+      "status": "completed",
+      "metrics": {
+        "test_accuracy": 90.4474,
+        "vocab_size": 42254
+      },
+      "submittedAt": "2026-12-17T13:26:06.630Z"
+    },
+    {
+      "id": "B13",
+      "qid": "V3-261012-B13",
+      "title": "多头注意力可视化",
+      "score": 100,
+      "status": "completed",
+      "metrics": {
+        "checks.output_shape": 1,
+        "checks.output_match": 1,
+        "checks.attention_shape": 1,
+        "checks.attention_match": 1,
+        "checks.row_sum": 1,
+        "checks_passed": 5,
+        "checks_total": 5,
+        "output_shape.0": 1,
+        "output_shape.1": 10,
+        "output_shape.2": 128,
+        "attention_shape.0": 1,
+        "attention_shape.1": 4,
+        "attention_shape.2": 10,
+        "attention_shape.3": 10
+      },
+      "submittedAt": "2026-12-17T13:03:30.883Z"
+    },
+    {
+      "id": "B14",
+      "qid": "V3-261012-B14",
+      "title": "PyTorch训练流程与TensorBoard",
+      "score": 98.87,
+      "status": "completed",
+      "metrics": {
+        "test_accuracy": 98.87,
+        "n_test": 10000
+      },
+      "submittedAt": "2026-12-17T13:06:13.828Z"
+    },
+    {
+      "id": "B15",
+      "qid": "V3-261012-B15",
+      "title": "数据增强对比",
+      "score": 96.925,
+      "status": "completed",
+      "metrics": {
+        "baseline_accuracy": 97.35,
+        "augmented_accuracy": 96.5,
+        "difference": -0.85,
+        "augment_transform_contract.present": 1,
+        "augment_transform_contract.callable": 1,
+        "augment_transform_contract.output_shape.0": 1,
+        "augment_transform_contract.output_shape.1": 28,
+        "augment_transform_contract.output_shape.2": 28,
+        "augment_transform_contract.ok": 1,
+        "normalize.0": 0.1307,
+        "normalize.1": 0.3081
+      },
+      "submittedAt": "2026-12-17T13:47:35.487Z"
+    },
+    {
+      "id": "B16",
+      "qid": "V3-261012-B16",
+      "title": "经典CNN图像分类架构对比",
+      "score": 97.71666666666665,
+      "status": "completed",
+      "metrics": {
+        "per_model_accuracy.LeNet": 97.15,
+        "per_model_accuracy.AlexNetMini": 97.95,
+        "per_model_accuracy.VGGNetMini": 98.05,
+        "mean_accuracy": 97.7167,
+        "normalize.0": 0.1307,
+        "normalize.1": 0.3081
+      },
+      "submittedAt": "2026-12-17T13:34:34.593Z"
+    },
+    {
+      "id": "B17",
+      "qid": "V3-261012-B17",
+      "title": "预训练BERT微调",
+      "score": 90.0390625,
+      "status": "completed",
+      "metrics": {
+        "test_accuracy": 90.0391,
+        "evaluated_samples": 1024,
+        "full_test_samples": 7600,
+        "sampling_seed": 42,
+        "n_test": 1024
+      },
+      "submittedAt": "2026-12-17T13:32:36.772Z"
+    }
+  ]
+}
